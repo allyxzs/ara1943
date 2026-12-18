@@ -1,0 +1,18 @@
+[package]
+name = "ara1943"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1943 Seed to Plate Notebook - seed saving and variety tasting notebook, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1943"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1943"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
